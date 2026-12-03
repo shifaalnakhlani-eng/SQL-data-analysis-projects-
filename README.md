@@ -11,6 +11,7 @@ A collection of practical projects spanning data analytics, business intelligenc
 | **Bank Loan Report** | Analyses a bank loan dataset with SQL and dashboard-oriented reporting materials. | SQL, dashboards | [Open project](01-SQL/bank-loan-report/) |
 | **Consumer Shopping Behavior Analysis** | Explores survey responses about shopping habits, customer preferences, and purchasing behavior through data cleaning, segmentation, summary statistics, and visual analysis. | Python, pandas, NumPy, Matplotlib, Seaborn | [Open project](02-Python/consumer-shopping-behavior/) |
 | **Customer Shopping Behavior — End-to-End Analysis** | An end-to-end customer analytics case study: Python data preparation, SQL business questions, a Power BI dashboard, and a presentation/report. | SQL, Python, Power BI, Jupyter Notebook | [Open project repository](https://github.com/shifaalnakhlani-eng/customer-trends-data-analysis-SQL-Python-PowerBI) |
+| **Excel Inventory Analysis** | Analyses 120 products, inventory value by category, recent unit sales, and reorder needs using Excel formulas, a PivotTable, and a dashboard chart. | Excel, PivotTables, formulas, charts | [Open project](04-Excel/Excel-Inventory-Analysis/) |
 
 ## Web development and application prototypes
 
@@ -27,6 +28,8 @@ A collection of practical projects spanning data analytics, business intelligenc
 02-Python/
   consumer-shopping-behavior/
 03-Power-BI/
+04-Excel/
+  Excel-Inventory-Analysis/
 ```
 
 The end-to-end Customer Shopping Behavior project is kept in its own repository because its dashboard, notebook, SQL queries, dataset, PDF report, and presentation form a complete standalone case study.
