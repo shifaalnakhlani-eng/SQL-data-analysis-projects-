@@ -1,0 +1,73 @@
+{
+  "title": "Zepto inventory snapshot",
+  "subtitle": "Catalog pricing, stock and stock value",
+  "cards": [
+    [
+      "Priced SKU rows",
+      "3,731"
+    ],
+    [
+      "Out-of-stock rows",
+      "453"
+    ],
+    [
+      "Stock at sale price",
+      "INR 2,243,081"
+    ]
+  ],
+  "panels": [
+    {
+      "title": "Top categories by stock value",
+      "suffix": " INR",
+      "rows": [
+        [
+          "Cooking Essentials",
+          337369.0
+        ],
+        [
+          "Munchies",
+          337369.0
+        ],
+        [
+          "Personal Care",
+          270849.0
+        ],
+        [
+          "Paan Corner",
+          270849.0
+        ],
+        [
+          "Packaged Food",
+          224385.0
+        ]
+      ]
+    },
+    {
+      "title": "Highest average listed discounts",
+      "suffix": "%",
+      "rows": [
+        [
+          "Fruits & Vegetables",
+          15.46
+        ],
+        [
+          "Meats, Fish & Eggs",
+          11.03
+        ],
+        [
+          "Packaged Food",
+          8.32
+        ],
+        [
+          "Chocolates & Candies",
+          8.32
+        ],
+        [
+          "Ice Cream & Desserts",
+          8.32
+        ]
+      ]
+    }
+  ],
+  "note": "Stock value equals available quantity times listed sale price. It is a snapshot measure."
+}

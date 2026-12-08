@@ -70,3 +70,9 @@ The workbook displays monetary values with a dollar sign, but the source does no
 ## Author
 
 Shifa Al Nakhli
+
+## Excel dashboard
+
+![Screenshot of the Excel dashboard showing four KPIs, category PivotTable and chart](inventory-dashboard.png)
+
+This capture is from Microsoft Excel. Excel recalculated all 240 inventory formulas, refreshed the category PivotTable, and confirmed the four published totals.

@@ -8,6 +8,7 @@ if ($rows.Count -ne 120 -or ($rows.'Product ID' | Sort-Object -Unique).Count -ne
 $excel = New-Object -ComObject Excel.Application
 $excel.Visible = $false
 $excel.DisplayAlerts = $false
+$excel.DefaultSheetDirection = -5003
 $book = $null
 try {
     $book = $excel.Workbooks.Add(-4167)
@@ -66,8 +67,8 @@ try {
     $values = $pivot.AddDataField($pivot.PivotFields('Inventory Value'), 'Stock Value', -4157)
     $values.NumberFormat = '"$"#,##0.00'
     $pivot.TableStyle2 = 'PivotStyleMedium9'
-    $dashboard.Columns.Item('A:F').ColumnWidth = 24
-    $chart = $dashboard.ChartObjects().Add(390,145,535,270).Chart
+    $dashboard.Columns.Item('A:F').ColumnWidth = 27
+    $chart = $dashboard.ChartObjects().Add(450,145,535,270).Chart
     $chart.ChartType = 57
     $chart.SetSourceData($dashboard.Range('A10:B14'))
     $chart.HasTitle = $true

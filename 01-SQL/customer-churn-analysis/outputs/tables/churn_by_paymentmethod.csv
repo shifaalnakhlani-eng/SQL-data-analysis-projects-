@@ -1,5 +1,5 @@
-segment,total_customers,churned_customers,churn_rate_pct
-Electronic check,2365,1071,45.29
-Mailed check,1612,308,19.11
-Bank transfer (automatic),1544,258,16.71
-Credit card (automatic),1522,232,15.24
+PaymentMethod,total_customers,churned_customers,avg_monthly_charges,avg_tenure,churn_rate_pct
+Electronic check,2365,1071,76.25581395348837,25.17463002114165,45.28541226215645
+Mailed check,1612,308,43.91705955334988,21.830024813895783,19.106699751861044
+Bank transfer (automatic),1544,258,67.19264896373056,43.65673575129534,16.70984455958549
+Credit card (automatic),1522,232,66.5123850197109,43.269382391590014,15.243101182654403
