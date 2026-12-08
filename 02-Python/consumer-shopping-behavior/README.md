@@ -18,17 +18,14 @@ Exploratory analysis of consumer shopping survey responses.
 - Payment-method and spending-category pivot tables
 - Charts for age distribution, satisfaction, payment mix and discount importance
 
-## Dataset required
-Place the original file at:
+## Dataset and setup
 
-`data/consumer_shopping_behavior_survey.csv`
+The checked-in [survey CSV](data/consumer_shopping_behavior_survey.csv) contains the 500 responses used in the analysis.
 
-The notebook upload did not include the CSV, so the dataset is intentionally not fabricated or substituted. Add the source dataset before running the notebook.
+1. Install the dependencies with `python -m pip install -r requirements.txt`.
+2. Open [the notebook](notebooks/consumer_shopping_behavior_analysis.ipynb) from this project folder and run all cells.
 
-## Run locally
-1. Install dependencies: `pip install -r requirements.txt`
-2. Open `notebooks/consumer_shopping_behavior_analysis.ipynb` in Jupyter.
-3. Ensure the CSV is saved in the project's `data/` folder.
+The notebook saves its four figures in `charts/`.
 
 ## Results and chart exports
 
