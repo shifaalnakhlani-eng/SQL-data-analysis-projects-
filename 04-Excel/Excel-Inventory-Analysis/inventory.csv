@@ -1,0 +1,121 @@
+Product ID,Product Name,Category,Current Stock,Units Sold (Last 30 Days),Reorder Level,Supplier,Unit Cost
+P1001,USB Cable Basic,Electronics,141,103,40,Alpha Trading,11.77
+P1002,USB Cable Standard,Electronics,164,6,20,Alpha Trading,12.47
+P1003,USB Cable Plus,Electronics,5,168,50,Alpha Trading,51.0
+P1004,USB Cable Premium,Electronics,180,94,20,Alpha Trading,38.01
+P1005,USB Cable Mini,Electronics,14,71,50,Evergreen Co,52.64
+P1006,Wireless Mouse Basic,Electronics,178,35,40,Evergreen Co,24.04
+P1007,Wireless Mouse Standard,Electronics,18,108,30,Cahaya Supplies,13.07
+P1008,Wireless Mouse Plus,Electronics,178,46,20,Delta Wholesale,43.38
+P1009,Wireless Mouse Premium,Electronics,169,94,50,Delta Wholesale,26.8
+P1010,Wireless Mouse Mini,Electronics,92,30,30,Evergreen Co,23.61
+P1011,Keyboard Basic,Electronics,164,56,50,Evergreen Co,58.97
+P1012,Keyboard Standard,Electronics,62,116,20,Cahaya Supplies,15.9
+P1013,Keyboard Plus,Electronics,69,117,50,Evergreen Co,37.8
+P1014,Keyboard Premium,Electronics,239,15,40,Evergreen Co,49.44
+P1015,Keyboard Mini,Electronics,89,80,20,Alpha Trading,11.15
+P1016,Headphones Basic,Electronics,154,56,40,Delta Wholesale,54.13
+P1017,Headphones Standard,Electronics,29,150,40,BrightSource,39.77
+P1018,Headphones Plus,Electronics,49,133,50,BrightSource,46.39
+P1019,Headphones Premium,Electronics,373,15,50,Alpha Trading,16.65
+P1020,Headphones Mini,Electronics,85,75,50,Evergreen Co,22.48
+P1021,Power Bank Basic,Electronics,147,49,50,BrightSource,12.32
+P1022,Power Bank Standard,Electronics,209,0,30,Delta Wholesale,51.22
+P1023,Power Bank Plus,Electronics,151,4,30,Delta Wholesale,35.8
+P1024,Power Bank Premium,Electronics,171,99,40,Alpha Trading,31.75
+P1025,Power Bank Mini,Electronics,250,3,50,Delta Wholesale,40.98
+P1026,Webcam Basic,Electronics,6,172,20,BrightSource,13.72
+P1027,Webcam Standard,Electronics,18,98,20,Evergreen Co,13.28
+P1028,Webcam Plus,Electronics,58,46,40,Evergreen Co,27.56
+P1029,Webcam Premium,Electronics,133,80,40,Alpha Trading,14.0
+P1030,Webcam Mini,Electronics,169,81,50,Delta Wholesale,24.22
+P1031,Notebook Basic,Stationery,10,127,30,Delta Wholesale,8.46
+P1032,Notebook Standard,Stationery,82,87,30,Cahaya Supplies,2.32
+P1033,Notebook Plus,Stationery,96,102,20,Alpha Trading,7.27
+P1034,Notebook Premium,Stationery,82,65,40,BrightSource,5.79
+P1035,Notebook Mini,Stationery,89,50,40,Delta Wholesale,7.66
+P1036,Gel Pen Pack Basic,Stationery,15,151,30,Alpha Trading,9.91
+P1037,Gel Pen Pack Standard,Stationery,89,108,40,Evergreen Co,9.61
+P1038,Gel Pen Pack Plus,Stationery,139,66,50,Alpha Trading,2.98
+P1039,Gel Pen Pack Premium,Stationery,116,46,30,Delta Wholesale,6.62
+P1040,Gel Pen Pack Mini,Stationery,108,102,20,Alpha Trading,8.51
+P1041,Stapler Basic,Stationery,71,81,20,BrightSource,4.91
+P1042,Stapler Standard,Stationery,25,178,40,Delta Wholesale,7.69
+P1043,Stapler Plus,Stationery,63,36,20,Alpha Trading,2.36
+P1044,Stapler Premium,Stationery,87,98,50,Evergreen Co,9.82
+P1045,Stapler Mini,Stationery,35,93,40,Alpha Trading,1.13
+P1046,File Folder Basic,Stationery,55,75,20,BrightSource,8.44
+P1047,File Folder Standard,Stationery,6,134,30,Evergreen Co,3.16
+P1048,File Folder Plus,Stationery,257,4,40,Alpha Trading,9.19
+P1049,File Folder Premium,Stationery,172,73,40,Evergreen Co,2.18
+P1050,File Folder Mini,Stationery,34,76,30,BrightSource,6.48
+P1051,Marker Set Basic,Stationery,15,90,30,Evergreen Co,1.56
+P1052,Marker Set Standard,Stationery,77,91,50,Alpha Trading,3.24
+P1053,Marker Set Plus,Stationery,6,189,40,Delta Wholesale,6.06
+P1054,Marker Set Premium,Stationery,176,84,20,Evergreen Co,5.61
+P1055,Marker Set Mini,Stationery,176,81,40,Evergreen Co,9.47
+P1056,Sticky Notes Basic,Stationery,91,77,40,BrightSource,4.75
+P1057,Sticky Notes Standard,Stationery,68,105,50,BrightSource,4.86
+P1058,Sticky Notes Plus,Stationery,61,119,30,BrightSource,9.46
+P1059,Sticky Notes Premium,Stationery,8,179,40,BrightSource,7.72
+P1060,Sticky Notes Mini,Stationery,274,5,20,BrightSource,2.45
+P1061,Water Bottle Basic,Kitchen,153,63,50,Delta Wholesale,9.26
+P1062,Water Bottle Standard,Kitchen,23,64,40,Cahaya Supplies,20.73
+P1063,Water Bottle Plus,Kitchen,148,62,50,Evergreen Co,22.97
+P1064,Water Bottle Premium,Kitchen,7,86,20,Alpha Trading,11.5
+P1065,Water Bottle Mini,Kitchen,66,54,20,BrightSource,29.23
+P1066,Frying Pan Basic,Kitchen,177,85,40,Evergreen Co,18.83
+P1067,Frying Pan Standard,Kitchen,3,106,40,Delta Wholesale,31.65
+P1068,Frying Pan Plus,Kitchen,62,53,40,Alpha Trading,22.46
+P1069,Frying Pan Premium,Kitchen,27,91,30,Delta Wholesale,3.37
+P1070,Frying Pan Mini,Kitchen,118,99,50,BrightSource,4.38
+P1071,Lunch Box Basic,Kitchen,71,53,30,Alpha Trading,8.8
+P1072,Lunch Box Standard,Kitchen,175,117,40,BrightSource,12.28
+P1073,Lunch Box Plus,Kitchen,355,0,30,Cahaya Supplies,4.18
+P1074,Lunch Box Premium,Kitchen,161,44,20,Evergreen Co,18.19
+P1075,Lunch Box Mini,Kitchen,41,170,50,Delta Wholesale,20.47
+P1076,Mug Basic,Kitchen,128,108,50,BrightSource,34.44
+P1077,Mug Standard,Kitchen,40,95,40,Delta Wholesale,34.66
+P1078,Mug Plus,Kitchen,23,29,20,Cahaya Supplies,16.78
+P1079,Mug Premium,Kitchen,12,189,20,Cahaya Supplies,22.16
+P1080,Mug Mini,Kitchen,11,100,40,Cahaya Supplies,17.27
+P1081,Knife Set Basic,Kitchen,234,10,40,BrightSource,4.1
+P1082,Knife Set Standard,Kitchen,196,0,40,Cahaya Supplies,15.21
+P1083,Knife Set Plus,Kitchen,317,6,50,BrightSource,19.15
+P1084,Knife Set Premium,Kitchen,2,96,20,Delta Wholesale,21.78
+P1085,Knife Set Mini,Kitchen,19,119,50,Alpha Trading,21.74
+P1086,Food Container Basic,Kitchen,129,117,30,Cahaya Supplies,26.06
+P1087,Food Container Standard,Kitchen,46,97,50,Alpha Trading,29.4
+P1088,Food Container Plus,Kitchen,179,37,50,Evergreen Co,27.09
+P1089,Food Container Premium,Kitchen,169,111,20,BrightSource,5.72
+P1090,Food Container Mini,Kitchen,11,86,20,Delta Wholesale,29.75
+P1091,Shampoo Basic,Personal Care,180,88,20,BrightSource,9.83
+P1092,Shampoo Standard,Personal Care,37,115,20,Evergreen Co,16.37
+P1093,Shampoo Plus,Personal Care,36,115,20,Delta Wholesale,6.04
+P1094,Shampoo Premium,Personal Care,80,113,20,BrightSource,5.69
+P1095,Shampoo Mini,Personal Care,147,29,50,Delta Wholesale,16.57
+P1096,Body Wash Basic,Personal Care,90,29,40,Evergreen Co,4.36
+P1097,Body Wash Standard,Personal Care,117,99,40,Evergreen Co,4.14
+P1098,Body Wash Plus,Personal Care,17,85,50,BrightSource,12.81
+P1099,Body Wash Premium,Personal Care,113,79,40,Delta Wholesale,9.46
+P1100,Body Wash Mini,Personal Care,160,45,20,Cahaya Supplies,17.65
+P1101,Toothpaste Basic,Personal Care,29,79,50,Evergreen Co,17.49
+P1102,Toothpaste Standard,Personal Care,149,46,50,BrightSource,3.19
+P1103,Toothpaste Plus,Personal Care,16,127,20,Cahaya Supplies,4.12
+P1104,Toothpaste Premium,Personal Care,133,49,40,Delta Wholesale,16.36
+P1105,Toothpaste Mini,Personal Care,190,0,50,Delta Wholesale,12.91
+P1106,Hand Cream Basic,Personal Care,186,13,50,Cahaya Supplies,8.02
+P1107,Hand Cream Standard,Personal Care,20,61,20,Cahaya Supplies,15.43
+P1108,Hand Cream Plus,Personal Care,70,111,20,Alpha Trading,16.43
+P1109,Hand Cream Premium,Personal Care,166,12,40,Delta Wholesale,17.98
+P1110,Hand Cream Mini,Personal Care,259,8,20,Alpha Trading,6.49
+P1111,Face Towel Basic,Personal Care,93,101,20,BrightSource,5.99
+P1112,Face Towel Standard,Personal Care,120,44,40,Cahaya Supplies,14.56
+P1113,Face Towel Plus,Personal Care,152,90,50,Evergreen Co,5.25
+P1114,Face Towel Premium,Personal Care,13,175,20,Evergreen Co,14.04
+P1115,Face Towel Mini,Personal Care,180,36,40,BrightSource,9.55
+P1116,Sunscreen Basic,Personal Care,215,8,40,Delta Wholesale,12.5
+P1117,Sunscreen Standard,Personal Care,140,35,40,BrightSource,12.29
+P1118,Sunscreen Plus,Personal Care,381,15,20,Evergreen Co,5.52
+P1119,Sunscreen Premium,Personal Care,155,74,40,BrightSource,10.76
+P1120,Sunscreen Mini,Personal Care,10,83,30,Cahaya Supplies,5.83
