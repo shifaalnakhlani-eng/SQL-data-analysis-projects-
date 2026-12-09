@@ -42,8 +42,8 @@ IBM Telco Customer Churn sample dataset. See source repository for original cont
 
 ## Dashboard preview
 
-![Customer churn dashboard showing 7,043 customers and churn by contract, tenure, payment method and internet service](reports/churn-dashboard.png)
+![Customer churn analysis showing churn by contract and tenure with a separate payment-method comparison](reports/churn-dashboard.png)
 
 This image is generated from the checked-in IBM sample CSV and reconciled SQL results. It is a static dashboard. The Power BI build guide and DAX measures are linked above.
 
-From the portfolio root, run `python verify_portfolio_analytics.py` to execute the eight SQLite queries and compare their results with independent Python calculations. Then run `powershell -File render_analytics_dashboards.ps1` to render the previews.
+From the portfolio root, run `python verify_portfolio_analytics.py` to execute the eight SQLite queries and compare their results with independent Python calculations. Run `python render_analyst_previews.py` from the repository root with pandas, NumPy and Matplotlib installed to render the static preview.
