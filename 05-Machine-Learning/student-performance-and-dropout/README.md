@@ -2,7 +2,11 @@
 
 An Albukhary International University machine learning group project with two separate analyses. The clustering study explores performance patterns in exam scores. The classification study compares models that predict student outcomes on a different dataset.
 
+[Read the coursework report (PDF)](coursework-report.pdf). The cover page was removed to omit student IDs.
+
 ## Student performance clustering
+
+![Elbow curve and PCA plot of the two exam-score clusters](student-performance-clusters.png)
 
 Shifa Adel Ali Alnakhlani led the unsupervised learning work. The team compared K-means with Ward hierarchical clustering on 1,000 exam records, using the elbow method and silhouette scores to assess candidate clusters. PCA was used to visualize the clusters.
 
